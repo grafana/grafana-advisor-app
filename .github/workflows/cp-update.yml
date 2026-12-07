@@ -24,8 +24,6 @@ jobs:
         uses: grafana/shared-workflows/actions/create-github-app-token@5bbb526b1728ca57fbe1750c4c27ab6ab06171c2 # create-github-app-token/v1.0
         with:
           github_app: grafana-plugins-platform-bot
-      - uses: grafana/plugin-actions/create-plugin-update@bdc3fc5420eca6f498629a8f5d1f43abf0b8ec26 # create-plugin-update/v2.1.1
+      - uses: grafana/plugin-actions/create-plugin-update@58ed8758fdb0985cbfd1720a9c193031798bb340 # create-plugin-update/v3.0.0
         with:
           token: ${{ steps.get-github-token.outputs.token }}
-          # The action defaults to Node 20, which makes npx fall back to create-plugin 7.x
-          node-version: 26
