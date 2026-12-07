@@ -27,3 +27,5 @@ jobs:
       - uses: grafana/plugin-actions/create-plugin-update@bdc3fc5420eca6f498629a8f5d1f43abf0b8ec26 # create-plugin-update/v2.1.1
         with:
           token: ${{ steps.get-github-token.outputs.token }}
+          # The action defaults to Node 20, which makes npx fall back to create-plugin 7.x
+          node-version: 26

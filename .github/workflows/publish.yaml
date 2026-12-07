@@ -50,4 +50,3 @@ jobs:
 
       # Other CI inputs
       run-playwright: true
-      node-version: 24

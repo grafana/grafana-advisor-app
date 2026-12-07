@@ -40,4 +40,3 @@ jobs:
       # Other CI inputs
       run-playwright: true
       upload-playwright-artifacts: true
-      node-version: 24
