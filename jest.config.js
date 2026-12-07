@@ -8,6 +8,10 @@ const { grafanaESModules, nodeModulesToTransform } = require('./.config/jest/uti
 module.exports = {
   // Jest configuration provided by Grafana scaffolding
   ...require('./.config/jest.config'),
+  // d3-interpolate 3.0.2+ only ships .mjs, which the scaffolded transform pattern doesn't match
+  transform: {
+    '^.+\\.m?(t|j)sx?$': require('./.config/jest.config').transform['^.+\\.(t|j)sx?$'],
+  },
   moduleNameMapper: {
     // Existing mappings from the base config
     ...require('./.config/jest.config').moduleNameMapper,
