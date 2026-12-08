@@ -22,7 +22,7 @@
     "@grafana/eslint-config": "10.0.3",
     "@grafana/plugin-docs-cli": "^1.0.0",
     "@grafana/plugin-e2e": "4.1.1",
-    "@grafana/sign-plugin": "^3.2.2",
+    "@grafana/sign-plugin": "^4.0.0",
     "@grafana/tsconfig": "2.2.0",
     "@playwright/test": "1.65.2",
     "@stylistic/eslint-plugin-ts": "4.4.1",
