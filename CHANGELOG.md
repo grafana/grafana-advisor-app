@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.6](https://github.com/grafana/grafana-advisor-app/compare/v1.1.5...v1.1.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* **test:** transform .mjs files in jest ([#558](https://github.com/grafana/grafana-advisor-app/issues/558)) ([aa5368a](https://github.com/grafana/grafana-advisor-app/commit/aa5368a3e6cb4a0c65d8b8c62542493ccb4f3642))
+
 ## [1.1.5](https://github.com/grafana/grafana-advisor-app/compare/v1.1.4...v1.1.5) (2026-11-25)
 
 
