@@ -82,7 +82,7 @@
     "@grafana/llm": "1.0.9",
     "@grafana/runtime": "13.3.2",
     "@grafana/schema": "13.3.2",
-    "@grafana/ui": "13.3.2",
+    "@grafana/ui": "100.0.0",
     "@reduxjs/toolkit": "2.16.0",
     "date-fns": "4.4.0",
     "react": "19.3.1",
